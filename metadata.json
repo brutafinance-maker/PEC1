@@ -1,0 +1,5 @@
+{
+  "name": "Simulador PEC - Prontuário Eletrônico do Cidadão v1",
+  "description": "Simulador educacional do sistema PEC (SUS) para treinamento de atendimentos em Unidades Básicas de Saúde.",
+  "requestFramePermissions": []
+}
